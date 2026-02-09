@@ -1,0 +1,26 @@
+# CAS Parser Tool - Requirements
+# ================================
+# Core dependencies for parsing CAS PDF files
+
+# Core parsing library
+casparser>=0.8.0
+
+# Optional: Faster PDF parsing (recommended)
+# Uncomment the line below for 10x faster parsing
+# PyMuPDF>=1.23.0
+
+# Note: The following are automatically installed with casparser:
+# - casparser-isin (ISIN/AMFI code lookup)
+# - pdfminer-six (PDF text extraction)
+# - pydantic>=2.0 (Data validation)
+# - python-dateutil (Date parsing)
+# - click (CLI framework)
+# - rich (Terminal formatting)
+
+# ================================
+# Development / Testing (optional)
+# Install with: pip install pytest pytest-mock pytest-cov
+# ================================
+# pytest>=7.0.0
+# pytest-mock>=3.10.0
+# pytest-cov>=4.0.0
